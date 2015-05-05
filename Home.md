@@ -1,4 +1,4 @@
-[[images/logo.png]]
+[[CopCarousel logo|images/logo.png =250px]]
 # Lightweight carousel with touch support and no dependencies
 
 This carousel was created because our team needed lightweight solution that would handle 50+ slides smoothly. Preferably with minimum dependencies. 
