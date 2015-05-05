@@ -65,4 +65,4 @@ var carousel = CopCarousel(document.querySelector('#carousel'), {
 });
 ```
 
-That is just a really basic setup. There are no controls included, but they can be easily added using public API methods. More in [[options|Options]] and [[demos|Demos]].
+That is just a really basic setup. There are no controls included, but they can be easily added using public API methods. More in [[options|Options]] and [[demos|http://tomaszlukasik.github.io/stp.copcarousel]].
